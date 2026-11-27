@@ -147,4 +147,6 @@ This is a Vite application with an Express/SQLite API. GitHub Pages hosts static
 
 The workflow builds the Vite app with the correct `/BillBloom/` asset path, runs the tests, and deploys the generated `dist` directory. GitHub Pages needs a custom Actions workflow for this build-and-deploy setup. See [GitHub's Pages publishing-source guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 #   b i l l b l o o m  
+ #   b l o o m _ b i l l  
+ #   b l o o m _ b i l l  
  
